@@ -83,7 +83,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         Kami siap merapikan daftar pustaka Anda! Melalui <a href="jasa-format-template-skripsi.html" class="text-brand-600 font-bold hover:underline">Jasa Format Skripsi</a> Pena Elit, kami akan mengonversi semua daftar referensi manual Anda menjadi format <em>Reference Manager</em> (Mendeley/Zotero) yang rapi, presisi, dan sesuai dengan panduan kampus Anda dalam semalam.
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20jasa%20merapikan%20daftar%20pustaka%20dengan%20Mendeley." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20jasa%20merapikan%20daftar%20pustaka%20dengan%20Mendeley." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Rapikan Daftar Pustaka Saya
                     </a>
                 </div>
@@ -158,7 +158,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         Gunakan layanan <a href="jasa-skripsi-purwakarta.html" class="text-brand-600 font-bold hover:underline">Konsultasi dan Bimbingan Proposal Skripsi</a> dari Pena Elit. Tim konsultan kami yang berpengalaman akan membimbing Anda menyusun draft proposal yang sistematis, minim celah revisi, dan bergaransi hingga ACC Sempro!
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20bimbingan%20membuat%20proposal%20skripsi." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20bimbingan%20membuat%20proposal%20skripsi." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Konsultasi Proposal Sekarang
                     </a>
                 </div>
@@ -243,7 +243,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         Tenang, kami punya solusinya! Gunakan <a href="cara-lolos-uji-turnitin.html" class="text-brand-600 font-bold hover:underline">Jasa Penurunan Plagiasi Turnitin</a> dari Pena Elit. Tim kami akan melakukan parafrase manual dipadukan dengan teknik ahli untuk menurunkan skor Turnitin hingga di bawah 20% (bisa disesuaikan permintaan kampus), dengan jaminan makna kalimat tetap terjaga. Tersedia pengerjaan kilat 24 Jam!
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20jasa%20penurunan%20skor%20Turnitin." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20jasa%20penurunan%20skor%20Turnitin." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Turunkan Skor Turnitin Saya
                     </a>
                 </div>
@@ -319,7 +319,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         <strong>Pena Elit</strong> hadir sebagai Partner Akademik Anda. Melalui layanan <a href="jasa-skripsi-purwakarta.html" class="text-brand-600 font-bold hover:underline">Konsultasi Skripsi Lengkap</a>, kami akan menjadi "Co-Pilot" Anda. Kami akan membantu merapikan format, mengolah data statistik yang rumit, memberikan bimbingan arah materi, hingga mendampingi simulasi sidang skripsi.
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20terhambat%20mengerjakan%20skripsi%20dan%20butuh%20konsultasi." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20terhambat%20mengerjakan%20skripsi%20dan%20butuh%20konsultasi." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Dapatkan Solusi Skripsi Sekarang
                     </a>
                 </div>

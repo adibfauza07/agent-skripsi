@@ -139,7 +139,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         <strong>Pena Elit</strong> adalah lembaga konsultan akademik terkemuka yang memiliki tim ahli lulusan PTN terbaik. Kami menawarkan harga yang sepadan dengan kualitas tinggi dan jaminan keamanan data 100%. Pembayaran dilakukan bertahap, menjamin kenyamanan Anda.
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20ingin%20konsultasi%20mengenai%20harga%20dan%20paket%20jasa%20skripsi." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20ingin%20konsultasi%20mengenai%20harga%20dan%20paket%20jasa%20skripsi." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Minta Penawaran Harga Sekarang
                     </a>
                 </div>
@@ -243,7 +243,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         Tim statistikawan profesional dari <strong>Pena Elit</strong> siap membantu Anda mengolah data kuantitatif yang bermasalah. Kami menyediakan <strong>Jasa Olah Data SPSS / PLS / AMOS / Eviews</strong> dengan tingkat akurasi 100%. Tidak hanya sekadar output mentah, kami juga memberikan narasi pembahasan Bab 4 yang komprehensif, siap masuk naskah, dan jaminan konsultasi membaca hasil data sebelum Anda maju sidang.
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20bantuan%20untuk%20mengolah%20data%20skripsi%20dengan%20SPSS." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20bantuan%20untuk%20mengolah%20data%20skripsi%20dengan%20SPSS." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Bantu Saya Olah Data Skripsi
                     </a>
                 </div>
@@ -337,7 +337,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         <strong>Pena Elit</strong> menyediakan layanan unggulan <strong>Mentoring dan Simulasi Persiapan Sidang (Mock-up Sempro)</strong>. Kami akan menelaah naskah proposal Anda, mencarikan kelemahan/celah yang berpotensi diserang dosen, dan melatih Anda menjawab rentetan pertanyaan sulit layaknya sedang berhadapan langsung dengan dosen penguji "killer" secara privat via Zoom.
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20tertarik%20dengan%20layanan%20Mentoring%20Simulasi%20Persiapan%20Sempro." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20tertarik%20dengan%20layanan%20Mentoring%20Simulasi%20Persiapan%20Sempro." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Booking Sesi Mentoring Sempro
                     </a>
                 </div>
@@ -423,7 +423,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         <strong>Pena Elit</strong> hadir sebagai solusi terpercaya. Kami bukan "joki lepas", melainkan lembaga konsultan akademik terstruktur dengan tim ahli lintas jurusan. Kami memberikan garansi lolos uji plagiasi Turnitin, sistem pembayaran bertahap yang sangat aman, dan garansi revisi pendampingan hingga Anda sah menyandang gelar sarjana. Keberhasilan Anda adalah reputasi kami.
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20layanan%20jasa%20skripsi%20yang%20aman%20dan%20terpercaya%20dengan%20sistem%20pembayaran%20bertahap." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20layanan%20jasa%20skripsi%20yang%20aman%20dan%20terpercaya%20dengan%20sistem%20pembayaran%20bertahap." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Hubungi Konsultan Pena Elit
                     </a>
                 </div>

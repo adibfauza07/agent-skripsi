@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id" class="scroll-smooth">
+<html lang="id" class="scroll-smooth overflow-x-hidden">
 <head>
     <!-- Google AdSense -->
     <meta name="google-adsense-account" content="ca-pub-2686817374015345">
@@ -72,6 +72,7 @@
         }
     </script>
     <style>
+        html, body { overflow-x: hidden; overflow-x: clip; max-width: 100%; }
         .glass-nav { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); }
         .hide-scrollbar::-webkit-scrollbar { display: none; }
         .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
@@ -93,7 +94,7 @@
 <body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-600 selection:text-white font-sans overflow-x-hidden">
 
     <!-- Navbar -->
-    <nav class="fixed w-full z-50 glass-nav transition-all duration-300 shadow-sm border-b border-slate-100" id="navbar">
+    <nav class="fixed top-0 left-0 right-0 w-full z-50 glass-nav transition-all duration-300 shadow-sm border-b border-slate-100" id="navbar">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-16">
                 <!-- Logo -->
@@ -123,7 +124,7 @@
                     <a href="template-skripsi.html" class="text-slate-600 hover:text-brand-600 font-medium transition-colors">Template</a>
                     <a href="index.html#keunggulan" class="text-slate-600 hover:text-brand-600 font-medium transition-colors">Keunggulan</a>
                     <a href="blog.html" class="text-brand-700 font-bold border-b-2 border-brand-700 transition-colors pb-1">Blog</a>
-                    <a href="https://wa.me/6281770450775" target="_blank" class="bg-brand-900 text-white px-5 py-2 rounded-full font-semibold transition-all shadow-md hover:shadow-lg hover:bg-brand-800 transform hover:-translate-y-0.5">
+                    <a href="https://wa.me/6283804374017" target="_blank" class="bg-brand-900 text-white px-5 py-2 rounded-full font-semibold transition-all shadow-md hover:shadow-lg hover:bg-brand-800 transform hover:-translate-y-0.5">
                         Hubungi Kami
                     </a>
                 </div>
@@ -154,7 +155,7 @@
                 <a href="index.html#keunggulan" class="block px-3 py-3 rounded-md text-base font-medium text-slate-700 hover:bg-slate-50 border-b border-slate-50">Keunggulan</a>
                 <a href="blog.html" class="block px-3 py-3 rounded-md text-base font-bold text-brand-700 bg-brand-50 border-b border-slate-50">Blog</a>
                 <div class="mt-4 px-3">
-                    <a href="https://wa.me/6281770450775" target="_blank" class="block w-full text-center bg-[#25D366] text-white px-4 py-3 rounded-xl font-bold shadow-md">
+                    <a href="https://wa.me/6283804374017" target="_blank" class="block w-full text-center bg-[#25D366] text-white px-4 py-3 rounded-xl font-bold shadow-md">
                         <i class="fa-brands fa-whatsapp text-lg mr-1"></i> Hubungi Admin
                     </a>
                 </div>
@@ -162,7 +163,7 @@
         </div>
     </nav>
 
-    <main class="pt-16">
+    <main class="pt-16 overflow-x-hidden">
         <!-- Hero Blog Section -->
         <section class="relative pt-16 pb-12 lg:pt-24 lg:pb-16 overflow-hidden bg-white border-b border-slate-100">
             <!-- Decorative Element -->
@@ -1058,7 +1059,7 @@
                     <div class="relative z-10 max-w-2xl mx-auto">
                         <h3 class="text-2xl md:text-3xl font-bold text-white mb-4">Pusing Baca Teori Terus?</h3>
                         <p class="text-brand-100 mb-8 text-base md:text-lg">Daripada waktu habis untuk pusing revisian, serahkan teknis penulisan skripsi Anda pada ahlinya. Konsultasikan naskah Anda bersama Tim Pena Elit sekarang juga.</p>
-                        <a href="https://wa.me/6281770450775" target="_blank" class="w-full sm:w-auto inline-flex items-center justify-center bg-white text-brand-900 hover:bg-brand-50 font-bold py-3.5 px-8 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1">
+                        <a href="https://wa.me/6283804374017" target="_blank" class="w-full sm:w-auto inline-flex items-center justify-center bg-white text-brand-900 hover:bg-brand-50 font-bold py-3.5 px-8 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1">
                             <i class="fa-brands fa-whatsapp text-xl mr-2 text-green-500"></i> Tanya Admin (Gratis)
                         </a>
                     </div>
@@ -1105,7 +1106,7 @@
                         <a href="https://linktr.ee/pena.elit" target="_blank" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-black hover:text-white transition-colors">
                             <i class="fa-brands fa-tiktok"></i>
                         </a>
-                        <a href="https://wa.me/6281770450775" target="_blank" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-[#25D366] hover:text-white transition-colors">
+                        <a href="https://wa.me/6283804374017" target="_blank" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-[#25D366] hover:text-white transition-colors">
                             <i class="fa-brands fa-whatsapp"></i>
                         </a>
                     </div>
@@ -1128,7 +1129,7 @@
         <button id="backToTopBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="bg-slate-800/80 backdrop-blur-sm text-white w-10 h-10 rounded-full flex items-center justify-center shadow-md hover:bg-brand-600 transition-all duration-300 opacity-0 translate-y-4 pointer-events-none" aria-label="Kembali ke Atas">
             <i class="fa-solid fa-chevron-up text-sm"></i>
         </button>
-        <a href="https://wa.me/6281770450775" target="_blank" class="bg-[#25D366] text-white w-14 h-14 rounded-full flex items-center justify-center shadow-xl hover:shadow-2xl hover:scale-110 transition-transform duration-300 group relative" aria-label="WhatsApp Kami">
+        <a href="https://wa.me/6283804374017" target="_blank" class="bg-[#25D366] text-white w-14 h-14 rounded-full flex items-center justify-center shadow-xl hover:shadow-2xl hover:scale-110 transition-transform duration-300 group relative" aria-label="WhatsApp Kami">
             <i class="fa-brands fa-whatsapp text-3xl"></i>
             <span class="absolute right-16 bg-white text-slate-800 text-sm font-semibold px-4 py-2 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 shadow-md whitespace-nowrap pointer-events-none border border-slate-100 scale-95 group-hover:scale-100 origin-right">
                 Konsultasi Skripsi

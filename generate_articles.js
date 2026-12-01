@@ -80,7 +80,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         Kami menyediakan <a href="jasa-skripsi-purwakarta.html" class="text-brand-600 font-bold hover:underline">Jasa Skripsi & Bimbingan Konsultasi Skripsi</a> yang siap mendampingi kamu dari pencarian judul hingga simulasi sidang. Bebaskan dirimu dari stres, lulus tepat waktu dengan kualitas riset yang membanggakan.
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20bantuan%20untuk%20jasa%20konsultasi%20skripsi." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20bantuan%20untuk%20jasa%20konsultasi%20skripsi." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Konsultasi Gratis Sekarang
                     </a>
                 </div>
@@ -167,7 +167,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         Tim <strong>Pena Elit</strong> menyediakan layanan <a href="jasa-publikasi-jurnal-sinta.html" class="text-brand-600 font-bold hover:underline">Jasa Publikasi Jurnal SINTA</a> yang bergaransi terbit (LoA). Mulai dari pra-review, penyesuaian template, hingga translate bahasa. Kami memiliki jaringan jurnal nasional terakreditasi SINTA 2 hingga 6 yang prosesnya cepat dan aman.
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20bantuan%20layanan%20publikasi%20jurnal%20SINTA." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20bantuan%20layanan%20publikasi%20jurnal%20SINTA." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Hubungi Admin Jurnal SINTA
                     </a>
                 </div>
@@ -251,7 +251,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         Serahkan kepada masternya di <strong>Pena Elit</strong>! Kami menyediakan <a href="jasa-format-template-skripsi.html" class="text-brand-600 font-bold hover:underline">Jasa Format & Template Skripsi</a> super kilat. Kami akan menyusun skripsimu sesuai dengan pedoman format kampusmu. Mulai dari layouting margin, heading, penomoran halaman romawi/angka yang presisi, hingga daftar pustaka otomatis.
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20ingin%20menggunakan%20jasa%20merapikan%20format%20skripsi." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20ingin%20menggunakan%20jasa%20merapikan%20format%20skripsi." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Rapikan Skripsi Saya Sekarang!
                     </a>
                 </div>
@@ -330,7 +330,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         <strong>Pena Elit</strong> menghadirkan layanan <a href="joki-tugas-kuliah.html" class="text-brand-600 font-bold hover:underline">Joki Tugas Kuliah & Pembuatan Makalah Presentasi</a> terpercaya. Dikerjakan oleh tenaga akademik ahli, dijamin bebas plagiasi (lolos Turnitin), rapi, dan cepat. Tersedia layanan <em>express</em> untuk tugas dadakan. Selamatkan IPK-mu, delegasikan tugasmu sekarang!
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20bantuan%20mengerjakan%20tugas%20kuliah%20secepatnya." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20bantuan%20mengerjakan%20tugas%20kuliah%20secepatnya." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Pesan Jasa Tugas Kuliah
                     </a>
                 </div>

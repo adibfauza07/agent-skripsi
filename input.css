@@ -108,3 +108,15 @@
 @keyframes shimmer {
   100% { transform: translateX(100%); }
 }
+
+html, body {
+  overflow-x: hidden;
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+#navbar {
+  top: 0;
+  left: 0;
+  right: 0;
+}

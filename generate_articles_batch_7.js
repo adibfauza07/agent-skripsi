@@ -107,7 +107,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         Jangan ambil risiko! Tim konsultan statistik dan akademik <strong>Pena Elit</strong> siap membimbing Anda menyusun <strong>Bab 3 Metodologi Penelitian, Pembuatan Kuesioner, hingga Olah Data SPSS / SmartPLS / EViews</strong> sampai tuntas dan bergaransi lolos revisi dosen.
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20ingin%20konsultasi%20mengenai%20penentuan%20sampel%20Bab%203%20dan%20olah%20data%20skripsi." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20ingin%20konsultasi%20mengenai%20penentuan%20sampel%20Bab%203%20dan%20olah%20data%20skripsi." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Konsultasi Bab 3 & Olah Data Sekarang
                     </a>
                 </div>
@@ -206,7 +206,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         Gunakan koleksi <a href="template-skripsi.html" class="text-brand-600 font-bold hover:underline">Template Skripsi Siap Pakai</a> kami atau serahkan langsung ke <a href="jasa-format-template-skripsi.html" class="text-brand-600 font-bold hover:underline">Jasa Merapikan Format Skripsi Word Express</a> dari <strong>Pena Elit</strong>! Dalam hitungan jam, dokumen skripsi Anda dijamin rapi 100% sesuai buku pedoman kampus.
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20bantuan%20merapikan%20format%20Word%2C%20daftar%20isi%2C%20dan%20daftar%20tabel%20skripsi%20saya." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20bantuan%20merapikan%20format%20Word%2C%20daftar%20isi%2C%20dan%20daftar%20tabel%20skripsi%20saya." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Rapikan Format Skripsi Saya Sekarang
                     </a>
                 </div>
@@ -289,7 +289,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         Bersama <a href="jasa-skripsi-purwakarta.html" class="text-brand-600 font-bold hover:underline">Layanan Konsultasi & Bimbingan Skripsi Pena Elit</a>, tim riset kami siap membantu mencarikan referensi jurnal SINTA/Internasional terkini, merumuskan <em>research gap</em> serta <em>novelty</em> yang kuat, dan mendampingi penyusunan proposal Bab 1–3 Anda hingga ACC Seminar Proposal!
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20bantuan%20mencari%20research%20gap%20dan%20menyusun%20Bab%201%20skripsi." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20bantuan%20mencari%20research%20gap%20dan%20menyusun%20Bab%201%20skripsi." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Konsultasikan Judul & Bab 1 Saya
                     </a>
                 </div>
@@ -377,7 +377,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         Percayakan pada <a href="jasa-publikasi-jurnal-sinta.html" class="text-brand-600 font-bold hover:underline">Layanan Konversi & Pendampingan Publikasi Jurnal SINTA</a> di <strong>Pena Elit</strong>! Kami bantu mulai dari ekstraksi skripsi ke format jurnal, parafrase bebas plagiasi, hingga pendampingan <em>fast-track</em> terbit LoA resmi di Jurnal Nasional Ber-ISSN maupun Terakreditasi SINTA 3, 4, 5, dan 6.
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20ingin%20konsultasi%20konversi%20skripsi%20ke%20jurnal%20dan%20publikasi%20jurnal%20SINTA." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20ingin%20konsultasi%20konversi%20skripsi%20ke%20jurnal%20dan%20publikasi%20jurnal%20SINTA." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Konsultasi Publikasi Jurnal & LoA Cepat
                     </a>
                 </div>

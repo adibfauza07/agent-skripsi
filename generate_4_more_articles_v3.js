@@ -109,7 +109,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         Jangan biarkan skripsi Anda terbengkalai! Tim konsultan akademik <strong>Pena Elit</strong> siap membantu Anda merancang kerangka pemikiran yang solid, sistematis, dan dijamin masuk akal (logis) di mata dosen penguji. Kami menyediakan layanan bimbingan privat penyusunan proposal, pencarian literatur jurnal bereputasi, hingga perumusan hipotesis yang presisi. 
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20bantuan%20konsultasi%20untuk%20menyusun%20kerangka%20pemikiran%20dan%20Bab%202%20skripsi%20saya." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20bantuan%20konsultasi%20untuk%20menyusun%20kerangka%20pemikiran%20dan%20Bab%202%20skripsi%20saya." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Konsultasi Kerangka Pemikiran Sekarang
                     </a>
                 </div>
@@ -215,7 +215,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         Tim <strong>Pena Elit</strong> menyediakan program unggulan <strong>Private Mock-Up (Simulasi) Sidang Skripsi Intensif</strong> via Zoom. Kami akan membedah naskah skripsi Anda, menyiapkan slide PowerPoint berstandar presentasi akademik, dan yang terpenting: melakukan role-play (simulasi) sidang di mana konsultan kami akan bertindak sebagai dosen penguji. Kami akan mencecar Anda dengan pertanyaan sulit dan melatih Anda menjawab dengan tenang, elegan, dan akademis. 
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20tertarik%20mengikuti%20program%20Mentoring%20dan%20Simulasi%20Persiapan%20Sidang%20Skripsi." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20tertarik%20mengikuti%20program%20Mentoring%20dan%20Simulasi%20Persiapan%20Sidang%20Skripsi." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Daftar Mentoring Simulasi Sidang
                     </a>
                 </div>
@@ -326,7 +326,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         Tenang, tim <strong>Pena Elit</strong> siap memberikan solusi instan dan profesional! Kami menawarkan layanan <strong>Penyusunan Bab 2 Eksklusif dan Jasa Parafrase Penurunan Turnitin</strong>. Tim penulis akademik kami yang berpengalaman akan merombak total struktur kalimat Bab 2 Anda secara manual (bukan dengan software spin artikel yang hasilnya berantakan), menjamin skor similarity turun drastis di bawah standar kampus (biasanya &lt; 20%), lengkap dengan garansi dan tambahan pencarian jurnal referensi internasional terbaru.
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20jasa%20parafrase%20Turnitin%20dan%20bantuan%20penyusunan%20Bab%202%20yang%20anti%20plagiat." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20jasa%20parafrase%20Turnitin%20dan%20bantuan%20penyusunan%20Bab%202%20yang%20anti%20plagiat." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Pesan Jasa Penurunan Turnitin
                     </a>
                 </div>
@@ -419,7 +419,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         Serahkan beban tersebut kepada tim desain dan akademisi <strong>Pena Elit</strong>! Kami menawarkan <strong>Layanan Pembuatan Slide PPT Presentasi Sidang Skripsi Premium</strong>. Kami akan meringkas ratusan halaman skripsi Anda menjadi 15-20 slide PPT yang super estetik, berkelas, lengkap dengan infografis, chart dinamis, dan animasi profesional yang dijamin akan membuat dosen penguji terkesan. Bonus: Kami juga akan menyusunkan naskah teks pidato (speaker notes) apa saja yang harus Anda ucapkan di tiap slidenya!
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20ingin%20memesan%20jasa%20pembuatan%20PPT%20Presentasi%20Sidang%20Skripsi%20yang%20profesional." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20ingin%20memesan%20jasa%20pembuatan%20PPT%20Presentasi%20Sidang%20Skripsi%20yang%20profesional." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Pesan Jasa Pembuatan PPT Sidang
                     </a>
                 </div>

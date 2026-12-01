@@ -41,7 +41,7 @@ const services = [
                 </p>
                 
                 <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                    <a href="https://wa.me/6281770450775" target="_blank" class="w-full sm:w-auto btn-gold text-lg font-bold py-4 px-8 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 flex items-center justify-center gap-3">
+                    <a href="https://wa.me/6283804374017" target="_blank" class="w-full sm:w-auto btn-gold text-lg font-bold py-4 px-8 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 flex items-center justify-center gap-3">
                         <i class="fa-brands fa-whatsapp text-2xl"></i> Konsultasi Gratis
                     </a>
                     <a href="#harga" class="w-full sm:w-auto bg-white border-2 border-brand-900 text-brand-900 hover:bg-brand-50 text-lg font-bold py-3.5 px-8 rounded-xl shadow-sm hover:shadow-md transition-all flex items-center justify-center gap-3">
@@ -194,7 +194,7 @@ const services = [
                         <li class="flex items-start gap-3"><i class="fa-solid fa-check text-green-500 mt-0.5"></i> <span>Bonus PPT Sidang</span></li>
                         <li class="flex items-start gap-3"><i class="fa-solid fa-check text-green-500 mt-0.5"></i> <span>Garansi Revisi</span></li>
                     </ul>
-                    <a href="https://wa.me/6281770450775" target="_blank" class="block w-full text-center border-2 border-brand-900 text-brand-900 hover:bg-brand-50 font-bold py-3 rounded-xl transition-colors mt-auto">Tanya Admin</a>
+                    <a href="https://wa.me/6283804374017" target="_blank" class="block w-full text-center border-2 border-brand-900 text-brand-900 hover:bg-brand-50 font-bold py-3 rounded-xl transition-colors mt-auto">Tanya Admin</a>
                 </div>
                 
                 <!-- Paket 2 -->
@@ -208,7 +208,7 @@ const services = [
                         <li class="flex items-start gap-3"><i class="fa-solid fa-check text-green-500 mt-0.5"></i> <span>Penulisan Narasi Bab 4-5</span></li>
                         <li class="flex items-start gap-3"><i class="fa-solid fa-check text-green-500 mt-0.5"></i> <span>Bimbingan Baca Data</span></li>
                     </ul>
-                    <a href="https://wa.me/6281770450775" target="_blank" class="block w-full text-center border-2 border-brand-900 text-brand-900 hover:bg-brand-50 font-bold py-3 rounded-xl transition-colors mt-auto">Tanya Admin</a>
+                    <a href="https://wa.me/6283804374017" target="_blank" class="block w-full text-center border-2 border-brand-900 text-brand-900 hover:bg-brand-50 font-bold py-3 rounded-xl transition-colors mt-auto">Tanya Admin</a>
                 </div>
                 
                 <!-- Paket 3 (Laris) -->
@@ -223,7 +223,7 @@ const services = [
                         <li class="flex items-start gap-3"><i class="fa-solid fa-star text-accent-500 mt-0.5"></i> <span>Lolos Plagiasi Turnitin</span></li>
                         <li class="flex items-start gap-3"><i class="fa-solid fa-star text-accent-500 mt-0.5"></i> <strong class="text-brand-700">Garansi ACC Sidang</strong></li>
                     </ul>
-                    <a href="https://wa.me/6281770450775" target="_blank" class="block w-full text-center btn-lux rounded-full text-white font-bold py-3.5 rounded-xl transition-all shadow-md hover:shadow-lg mt-auto hover:-translate-y-1 transform">Ambil Full Service</a>
+                    <a href="https://wa.me/6283804374017" target="_blank" class="block w-full text-center btn-lux rounded-full text-white font-bold py-3.5 rounded-xl transition-all shadow-md hover:shadow-lg mt-auto hover:-translate-y-1 transform">Ambil Full Service</a>
                 </div>
                 
                 <!-- Paket 4 -->
@@ -240,7 +240,7 @@ const services = [
                         <li class="flex items-start gap-3"><i class="fa-solid fa-check text-green-500 mt-0.5"></i> <span>Daftar Isi Otomatis</span></li>
                         <li class="flex items-start gap-3"><i class="fa-solid fa-check text-green-500 mt-0.5"></i> <span>Tersedia Kilat 24 Jam</span></li>
                     </ul>
-                    <a href="https://wa.me/6281770450775" target="_blank" class="block w-full text-center border-2 border-brand-900 text-brand-900 hover:bg-brand-50 font-bold py-3 rounded-xl transition-colors mt-auto">Tanya Admin</a>
+                    <a href="https://wa.me/6283804374017" target="_blank" class="block w-full text-center border-2 border-brand-900 text-brand-900 hover:bg-brand-50 font-bold py-3 rounded-xl transition-colors mt-auto">Tanya Admin</a>
                 </div>
             </div>
         </div>
@@ -282,7 +282,7 @@ const services = [
             </div>
             
             <div class="mt-16 text-center" data-aos="zoom-in">
-                <a href="https://wa.me/6281770450775" target="_blank" class="inline-flex items-center justify-center gap-3 btn-lux rounded-full text-lg font-bold py-4 px-10 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 w-full sm:w-auto">
+                <a href="https://wa.me/6283804374017" target="_blank" class="inline-flex items-center justify-center gap-3 btn-lux rounded-full text-lg font-bold py-4 px-10 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 w-full sm:w-auto">
                     <i class="fa-solid fa-phone-volume text-2xl"></i> Hubungi Admin Sekarang
                 </a>
             </div>
@@ -319,7 +319,7 @@ const services = [
                     </p>
                     
                     <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center">
-                        <a href="https://wa.me/628211541284" target="_blank" class="w-full sm:w-auto btn-gold text-lg font-bold py-4 px-8 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 flex items-center justify-center gap-3">
+                        <a href="https://wa.me/6283804374017" target="_blank" class="w-full sm:w-auto btn-gold text-lg font-bold py-4 px-8 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 flex items-center justify-center gap-3">
                             <i class="fa-brands fa-whatsapp text-2xl"></i> Rapikan Naskah Saya
                         </a>
                     </div>
@@ -427,7 +427,7 @@ const services = [
                 <div class="relative z-10 p-10 md:p-16 text-center text-white">
                     <h3 class="text-3xl md:text-5xl font-extrabold mb-6">Mulai dari Rp 5.000 / Lembar Saja!</h3>
                     <p class="text-blue-100 text-lg md:text-xl mb-10 max-w-3xl mx-auto">Terjangkau untuk mahasiswa. Lampirkan file Word Anda dan Buku Pedoman Skripsi (PDF). Selesai secara kilat.</p>
-                    <a href="https://wa.me/628211541284" target="_blank" class="inline-flex items-center justify-center gap-3 bg-white text-blue-700 text-lg font-bold py-4 px-10 rounded-xl shadow-lg hover:shadow-xl hover:bg-slate-50 transition-all transform hover:-translate-y-1">
+                    <a href="https://wa.me/6283804374017" target="_blank" class="inline-flex items-center justify-center gap-3 bg-white text-blue-700 text-lg font-bold py-4 px-10 rounded-xl shadow-lg hover:shadow-xl hover:bg-slate-50 transition-all transform hover:-translate-y-1">
                         <i class="fa-brands fa-whatsapp text-2xl"></i> Konsultasikan Naskah Word Anda
                     </a>
                 </div>
@@ -464,7 +464,7 @@ const services = [
             </p>
             
             <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                <a href="https://wa.me/6281770450775" target="_blank" class="w-full sm:w-auto btn-gold text-lg font-bold py-4 px-8 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 flex items-center justify-center gap-3">
+                <a href="https://wa.me/6283804374017" target="_blank" class="w-full sm:w-auto btn-gold text-lg font-bold py-4 px-8 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 flex items-center justify-center gap-3">
                     <i class="fa-solid fa-paper-plane"></i> Kirim Soal Tugas
                 </a>
                 <a href="#jenis" class="w-full sm:w-auto bg-white border-2 border-brand-900 text-brand-900 hover:bg-brand-50 text-lg font-bold py-3.5 px-8 rounded-xl shadow-sm hover:shadow-md transition-all flex items-center justify-center gap-3">
@@ -578,7 +578,7 @@ const services = [
                         <p class="text-slate-300 text-sm lg:text-base leading-relaxed">Tugas murni diketik orisinal (bukan copy-paste), dengan referensi valid. Aman dari kecurigaan Dosen Pengampu.</p>
                     </div>
                     <div class="shrink-0 w-full md:w-auto">
-                        <a href="https://wa.me/6281770450775" target="_blank" class="w-full text-center btn-lux rounded-full text-lg font-bold py-4 px-8 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 block">Pesan Sekarang</a>
+                        <a href="https://wa.me/6283804374017" target="_blank" class="w-full text-center btn-lux rounded-full text-lg font-bold py-4 px-8 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 block">Pesan Sekarang</a>
                     </div>
                 </div>
             </div>
@@ -648,7 +648,7 @@ const services = [
             </p>
             
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="https://wa.me/6281770450775" target="_blank" class="w-full sm:w-auto btn-gold text-lg font-bold py-4 px-10 rounded-xl shadow-[0_0_20px_rgba(234,179,8,0.4)] hover:shadow-[0_0_30px_rgba(234,179,8,0.6)] transition-all transform hover:-translate-y-1 flex items-center justify-center gap-3">
+                <a href="https://wa.me/6283804374017" target="_blank" class="w-full sm:w-auto btn-gold text-lg font-bold py-4 px-10 rounded-xl shadow-[0_0_20px_rgba(234,179,8,0.4)] hover:shadow-[0_0_30px_rgba(234,179,8,0.6)] transition-all transform hover:-translate-y-1 flex items-center justify-center gap-3">
                     <i class="fa-solid fa-paper-plane text-xl"></i> Cek Slot Publikasi Tersedia
                 </a>
             </div>
@@ -748,7 +748,7 @@ const services = [
             <h2 class="text-3xl md:text-4xl font-bold mb-6">Waktu Sangat Berharga. Segera Amankan Slot!</h2>
             <p class="text-lg text-brand-100 mb-10 max-w-2xl mx-auto">Kirimkan Skripsi/Tesis Anda. Kami review GRATIS untuk dicarikan jurnal Sinta yang memiliki jadwal terbit (Issue) terdekat.</p>
             
-            <a href="https://wa.me/6281770450775" target="_blank" class="inline-flex items-center justify-center w-full sm:w-auto btn-lux rounded-full text-white text-lg font-bold py-4 px-10 shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 gap-3">
+            <a href="https://wa.me/6283804374017" target="_blank" class="inline-flex items-center justify-center w-full sm:w-auto btn-lux rounded-full text-white text-lg font-bold py-4 px-10 shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 gap-3">
                 <i class="fa-brands fa-whatsapp text-2xl"></i> Hubungi Admin Sinta
             </a>
             

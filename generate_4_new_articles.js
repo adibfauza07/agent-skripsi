@@ -67,7 +67,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         Tim <strong>Pena Elit</strong> siap menjadi mentor sekaligus "Co-Pilot" skripsimu! Melalui layanan <a href="jasa-skripsi-purwakarta.html" class="text-brand-600 font-bold hover:underline">Bimbingan Skripsi Intensif</a>, kami akan memecah kebuntuanmu, memberikan arahan materi, hingga membantu penyusunan draf agar skripsimu kembali <em>on track</em> menuju ACC.
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20stuck%20mengerjakan%20skripsi%20dan%20butuh%20bantuan." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20stuck%20mengerjakan%20skripsi%20dan%20butuh%20bantuan." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Dapatkan Solusi Skripsi Sekarang
                     </a>
                 </div>
@@ -141,7 +141,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         Serahkan pada ahlinya! <strong>Pena Elit</strong> menyediakan <a href="joki-tugas-kuliah.html" class="text-brand-600 font-bold hover:underline">Jasa Pembuatan PowerPoint Presentasi</a>. Kami akan menyarikan inti skripsimu menjadi puluhan slide ringkas, mendesainnya dengan layout premium, dan menyisipkan bagan/grafik menarik yang dijamin memukau dosen penguji!
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20jasa%20desain%20PPT%20untuk%20sidang%20skripsi." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20jasa%20desain%20PPT%20untuk%20sidang%20skripsi." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Pesan Desain PPT Sidang
                     </a>
                 </div>
@@ -206,7 +206,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         Kami siap membantu merapikan, melengkapi, dan memperbaiki kualitas skripsimu! Melalui <a href="jasa-skripsi-purwakarta.html" class="text-brand-600 font-bold hover:underline">Jasa Konsultasi Skripsi</a> Pena Elit, kami akan membimbingmu agar draft penelitianmu menjadi sempurna sebelum diajukan ke dosen pembimbing.
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20bantuan%20konsultasi%20untuk%20merevisi%20skripsi." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20bantuan%20konsultasi%20untuk%20merevisi%20skripsi." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Konsultasi Skripsi Sekarang
                     </a>
                 </div>
@@ -276,7 +276,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         Gunakan layanan <a href="jasa-skripsi-purwakarta.html" class="text-brand-600 font-bold hover:underline">Bimbingan Skripsi & Olah Data</a> dari Pena Elit. Konsultan akademik kami siap membantu merapikan format tesis/skripsimu, menjalankan pengujian statistik dengan SPSS/SmartPLS, serta menyiapkan presentasi sidang yang maksimal.
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20layanan%20bimbingan%20dan%20olah%20data%20akademik." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20layanan%20bimbingan%20dan%20olah%20data%20akademik." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Hubungi Konsultan Kami
                     </a>
                 </div>

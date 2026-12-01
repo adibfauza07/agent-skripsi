@@ -32,7 +32,7 @@ const services = [
                 </p>
                 
                 <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                    <a href="https://wa.me/6281770450775" class="w-full sm:w-auto btn-gold text-lg font-bold py-4 px-8 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 flex items-center justify-center gap-3">
+                    <a href="https://wa.me/6283804374017" class="w-full sm:w-auto btn-gold text-lg font-bold py-4 px-8 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 flex items-center justify-center gap-3">
                         <i class="fa-brands fa-whatsapp text-2xl"></i> Konsultasi Gratis Sekarang
                     </a>
                 </div>
@@ -100,7 +100,7 @@ const services = [
                         <li class="flex items-start gap-2"><i class="fa-solid fa-check text-green-500 mt-0.5"></i> Latar Belakang Singkat</li>
                         <li class="flex items-start gap-2"><i class="fa-solid fa-check text-green-500 mt-0.5"></i> Rekomendasi Jurnal Rujukan</li>
                     </ul>
-                    <a href="https://wa.me/6281770450775" target="_blank" class="block w-full text-center bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold py-2 rounded-lg transition-colors">Pilih Paket</a>
+                    <a href="https://wa.me/6283804374017" target="_blank" class="block w-full text-center bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold py-2 rounded-lg transition-colors">Pilih Paket</a>
                 </div>
                 <!-- Paket 2 -->
                 <div class="bg-white rounded-2xl p-6 shadow-md hover:shadow-xl transition-all border border-slate-100 flex flex-col" data-aos="fade-up" data-aos-delay="200">
@@ -112,7 +112,7 @@ const services = [
                         <li class="flex items-start gap-2"><i class="fa-solid fa-check text-green-500 mt-0.5"></i> PPT Sidang Sempro</li>
                         <li class="flex items-start gap-2"><i class="fa-solid fa-check text-green-500 mt-0.5"></i> Garansi Lolos Turnitin</li>
                     </ul>
-                    <a href="https://wa.me/6281770450775" target="_blank" class="block w-full text-center bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold py-2 rounded-lg transition-colors">Pilih Paket</a>
+                    <a href="https://wa.me/6283804374017" target="_blank" class="block w-full text-center bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold py-2 rounded-lg transition-colors">Pilih Paket</a>
                 </div>
                 <!-- Paket 3 -->
                 <div class="bg-white rounded-2xl p-6 shadow-md hover:shadow-xl transition-all border border-slate-100 flex flex-col relative transform md:-translate-y-4" data-aos="fade-up" data-aos-delay="300">
@@ -125,7 +125,7 @@ const services = [
                         <li class="flex items-start gap-2"><i class="fa-solid fa-check text-brand-500 mt-0.5"></i> Garansi Revisi Dosen Tak Terbatas</li>
                         <li class="flex items-start gap-2"><i class="fa-solid fa-check text-brand-500 mt-0.5"></i> Mentoring 1-on-1 via Zoom</li>
                     </ul>
-                    <a href="https://wa.me/6281770450775" target="_blank" class="block w-full text-center bg-brand-600 hover:bg-brand-700 text-white font-semibold py-2.5 rounded-lg transition-colors shadow-md hover:shadow-lg">Pilih Paket</a>
+                    <a href="https://wa.me/6283804374017" target="_blank" class="block w-full text-center bg-brand-600 hover:bg-brand-700 text-white font-semibold py-2.5 rounded-lg transition-colors shadow-md hover:shadow-lg">Pilih Paket</a>
                 </div>
                 <!-- Paket 4 -->
                 <div class="bg-white rounded-2xl p-6 shadow-md hover:shadow-xl transition-all border border-slate-100 flex flex-col" data-aos="fade-up" data-aos-delay="400">
@@ -136,7 +136,7 @@ const services = [
                         <li class="flex items-start gap-2"><i class="fa-solid fa-check text-green-500 mt-0.5"></i> Penulisan Narasi Bab 4 & 5</li>
                         <li class="flex items-start gap-2"><i class="fa-solid fa-check text-green-500 mt-0.5"></i> Penjelasan Cara Membaca Data</li>
                     </ul>
-                    <a href="https://wa.me/6281770450775" target="_blank" class="block w-full text-center bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold py-2 rounded-lg transition-colors">Pilih Paket</a>
+                    <a href="https://wa.me/6283804374017" target="_blank" class="block w-full text-center bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold py-2 rounded-lg transition-colors">Pilih Paket</a>
                 </div>
             </div>
         </div>
@@ -204,7 +204,7 @@ const services = [
                     </p>
                     
                     <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center">
-                        <a href="https://wa.me/6281770450775" class="w-full sm:w-auto bg-blue-600 text-white text-lg font-bold py-4 px-8 rounded-xl shadow-lg hover:bg-blue-700 transition-all transform hover:-translate-y-1 flex items-center justify-center gap-3">
+                        <a href="https://wa.me/6283804374017" class="w-full sm:w-auto bg-blue-600 text-white text-lg font-bold py-4 px-8 rounded-xl shadow-lg hover:bg-blue-700 transition-all transform hover:-translate-y-1 flex items-center justify-center gap-3">
                             <i class="fa-brands fa-whatsapp text-2xl"></i> Pesan Jasa Edit Format
                         </a>
                     </div>
@@ -295,7 +295,7 @@ const services = [
             </p>
             
             <div class="flex justify-center" data-aos="fade-up" data-aos-delay="200">
-                <a href="https://wa.me/6281770450775" class="bg-purple-600 text-white text-lg font-bold py-4 px-10 rounded-xl shadow-[0_10px_20px_rgba(147,51,234,0.3)] hover:bg-purple-700 transition-all transform hover:-translate-y-1 hover:shadow-[0_15px_30px_rgba(147,51,234,0.4)] flex items-center gap-3">
+                <a href="https://wa.me/6283804374017" class="bg-purple-600 text-white text-lg font-bold py-4 px-10 rounded-xl shadow-[0_10px_20px_rgba(147,51,234,0.3)] hover:bg-purple-700 transition-all transform hover:-translate-y-1 hover:shadow-[0_15px_30px_rgba(147,51,234,0.4)] flex items-center gap-3">
                     <i class="fa-solid fa-paper-plane"></i> Kirim Soal Tugas Sekarang
                 </a>
             </div>
@@ -382,7 +382,7 @@ const services = [
             </p>
             
             <div class="flex justify-center" data-aos="fade-up" data-aos-delay="200">
-                <a href="https://wa.me/6281770450775" class="bg-brand-600 text-white text-lg font-bold py-4 px-10 rounded-xl shadow-lg hover:bg-brand-700 transition-all transform hover:-translate-y-1 flex items-center gap-3">
+                <a href="https://wa.me/6283804374017" class="bg-brand-600 text-white text-lg font-bold py-4 px-10 rounded-xl shadow-lg hover:bg-brand-700 transition-all transform hover:-translate-y-1 flex items-center gap-3">
                     <i class="fa-brands fa-whatsapp"></i> Cek Ketersediaan Slot Jurnal
                 </a>
             </div>

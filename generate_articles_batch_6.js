@@ -83,7 +83,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         Tim <strong>Pena Elit</strong> menyediakan layanan <strong>Konsultasi & Pembuatan Kuesioner Skripsi</strong>, di mana kami akan menyusunkan daftar pernyataan kuesioner berdasarkan Grand Theory yang valid, beserta jasa olah data hingga Bab 4 selesai. Kami jamin data Anda akan lulus uji asumsi klasik dan linear berganda!
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20bantuan%20membuat%20kuesioner%20dan%20olah%20data%20SPSS." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20bantuan%20membuat%20kuesioner%20dan%20olah%20data%20SPSS." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Konsultasikan Kuesioner Saya
                     </a>
                 </div>
@@ -163,7 +163,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         Serahkan saja urusan <em>formatting</em> ke ahlinya! <strong>Pena Elit</strong> menyediakan <a href="jasa-format-template-skripsi.html" class="text-brand-600 font-bold hover:underline">Jasa Formatting Skripsi Express (1 Malam Selesai)</a>. Kami akan merapikan naskah Anda agar 100% <em>layout</em>-nya mematuhi pedoman penulisan skripsi kampus Anda, lengkap dengan daftar pustaka Mendeley otomatis.
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20jasa%20merapikan%20format%20Word%20skripsi%20saya%20agar%20rapi%20otomatis." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20jasa%20merapikan%20format%20Word%20skripsi%20saya%20agar%20rapi%20otomatis." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Rapikan Skripsi Saya Sekarang
                     </a>
                 </div>
@@ -232,7 +232,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         Jangan biarkan skripsimu mangkrak di garis finish! <strong>Pena Elit</strong> menyediakan layanan <strong>Penyusunan Pembahasan Bab 4 & Bab 5</strong>. Kami akan membantu mengubah <em>output</em> SPSS/data mentahmu menjadi narasi analisis yang mendalam, tajam, komprehensif, dan siap disidangkan di hadapan dosen penguji killer sekalipun!
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20bantuan%20menyelesaikan%20Bab%204%20dan%205%20skripsi%20saya." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20bantuan%20menyelesaikan%20Bab%204%20dan%205%20skripsi%20saya." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Bantu Selesaikan Bab Akhir Saya
                     </a>
                 </div>
@@ -300,7 +300,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         Jadikan <strong>Pena Elit</strong> sebagai <strong>Shadow-Advisor (Pembimbing Bayangan)</strong> Anda! Kami siap menelaah coretan revisi dari dosen Anda, merumuskan <em>counter-argument</em> yang elegan, dan merevisi naskah skripsi Anda dengan standar akademis tinggi (High-End) yang pasti memuaskan ego dosen killer sekalipun.
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20punya%20kendala%20banyak%20revisi%20dari%20dosen%20pembimbing%20dan%20butuh%20bantuan." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20punya%20kendala%20banyak%20revisi%20dari%20dosen%20pembimbing%20dan%20butuh%20bantuan." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Konsultasi Revisi Dosen Disini
                     </a>
                 </div>

@@ -82,7 +82,7 @@ const articles = [
                     <p class="text-slate-700 font-medium">
                         Layanan <strong>Jasa Bimbingan Pembuatan Kuesioner & Olah Data Statistik</strong> kami siap membantu Anda mulai dari penyusunan matriks penelitian, pembuatan kuesioner Google Form, hingga lolos uji validitas dan reliabilitas. Data dijamin valid, aman, dan siap disidangkan!
                     </p>
-                    <a href="https://wa.me/6282121300902?text=Halo%20Admin,%20saya%20butuh%20bantuan%20pembuatan%20kuesioner%20dan%20olah%20data%20untuk%20skripsi%20saya" target="_blank" class="inline-block mt-4 bg-brand-600 text-white font-bold py-2 px-6 rounded-full hover:bg-brand-700 transition-colors shadow-lg shadow-brand-500/30">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin,%20saya%20butuh%20bantuan%20pembuatan%20kuesioner%20dan%20olah%20data%20untuk%20skripsi%20saya" target="_blank" class="inline-block mt-4 bg-brand-600 text-white font-bold py-2 px-6 rounded-full hover:bg-brand-700 transition-colors shadow-lg shadow-brand-500/30">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Konsultasi Kuesioner Sekarang
                     </a>
                 </div>
@@ -150,7 +150,7 @@ const articles = [
                     <p class="text-slate-700 font-medium">
                         Gunakan layanan <strong>Cek Turnitin (No Repository Resmi) & Jasa Parafrase Manual</strong> dari tim ahli bahasa kami. Kami akan merombak susunan kalimat Anda secara akademis hingga lolos standar kampus (skor < 20%) tanpa mengubah makna penelitian.
                     </p>
-                    <a href="https://wa.me/6282121300902?text=Halo%20Admin,%20saya%20ingin%20cek%20Turnitin%20dan%20tanya%20jasa%20parafrase%20penurun%20plagiasi" target="_blank" class="inline-block mt-4 bg-brand-600 text-white font-bold py-2 px-6 rounded-full hover:bg-brand-700 transition-colors shadow-lg shadow-brand-500/30">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin,%20saya%20ingin%20cek%20Turnitin%20dan%20tanya%20jasa%20parafrase%20penurun%20plagiasi" target="_blank" class="inline-block mt-4 bg-brand-600 text-white font-bold py-2 px-6 rounded-full hover:bg-brand-700 transition-colors shadow-lg shadow-brand-500/30">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Pesan Jasa Turnitin & Parafrase
                     </a>
                 </div>
@@ -220,7 +220,7 @@ const articles = [
                     <p class="text-slate-700 font-medium">
                         Kami menyediakan <strong>Layanan Konsultasi Judul & Pencarian Jurnal Referensi (Nasional/Internasional)</strong>. Kami akan merumuskan 3 opsi judul proposal yang inovatif lengkap dengan matriks variabel dan PDF jurnal pendukungnya. Anda tinggal membawanya ke dosen pembimbing!
                     </p>
-                    <a href="https://wa.me/6282121300902?text=Halo%20Admin,%20saya%20ingin%20konsultasi%20pembuatan%20judul%20skripsi%20dan%20pencarian%20jurnal" target="_blank" class="inline-block mt-4 bg-brand-600 text-white font-bold py-2 px-6 rounded-full hover:bg-brand-700 transition-colors shadow-lg shadow-brand-500/30">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin,%20saya%20ingin%20konsultasi%20pembuatan%20judul%20skripsi%20dan%20pencarian%20jurnal" target="_blank" class="inline-block mt-4 bg-brand-600 text-white font-bold py-2 px-6 rounded-full hover:bg-brand-700 transition-colors shadow-lg shadow-brand-500/30">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Pesan Jasa Pencarian Judul & Jurnal
                     </a>
                 </div>
@@ -293,7 +293,7 @@ const articles = [
                     <p class="text-slate-700 font-medium">
                         Serahkan pada <strong>Layanan Jasa Translate Abstrak & Proofreading Akademis</strong> dari kami! Dikerjakan secara manual oleh translator berpengalaman dengan menggunakan standar kosa kata akademis (Academic English) yang dijamin lolos revisi penguji. Pengerjaan cepat, hasil tepat sasaran.
                     </p>
-                    <a href="https://wa.me/6282121300902?text=Halo%20Admin,%20saya%20butuh%20jasa%20translate%20dan%20proofreading%20abstrak%20skripsi%20bahasa%20Inggris" target="_blank" class="inline-block mt-4 bg-brand-600 text-white font-bold py-2 px-6 rounded-full hover:bg-brand-700 transition-colors shadow-lg shadow-brand-500/30">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin,%20saya%20butuh%20jasa%20translate%20dan%20proofreading%20abstrak%20skripsi%20bahasa%20Inggris" target="_blank" class="inline-block mt-4 bg-brand-600 text-white font-bold py-2 px-6 rounded-full hover:bg-brand-700 transition-colors shadow-lg shadow-brand-500/30">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Pesan Jasa Translate Abstrak
                     </a>
                 </div>

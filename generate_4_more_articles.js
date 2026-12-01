@@ -73,7 +73,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         Amankan nilai sidangmu dengan layanan <a href="jasa-skripsi-purwakarta.html" class="text-brand-600 font-bold hover:underline">Bimbingan Skripsi Spesialis Mentoring Sidang</a> dari Pena Elit. Kami akan meninjau skripsimu, mencari celah yang mungkin ditanyakan dosen, dan mengadakan "Mock-Up Sidang" (simulasi sidang) secara personal sebelum hari H.
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20ingin%20berkonsultasi%20untuk%20persiapan%20menghadapi%20sidang%20skripsi." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20ingin%20berkonsultasi%20untuk%20persiapan%20menghadapi%20sidang%20skripsi." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Konsultasi Persiapan Sidang
                     </a>
                 </div>
@@ -147,7 +147,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         Tim Akademik <strong>Pena Elit</strong> siap membantumu! Melalui layanan <a href="jasa-skripsi-purwakarta.html" class="text-brand-600 font-bold hover:underline">Pembuatan Judul dan Outline Skripsi</a>, kami akan merekomendasikan beberapa opsi judul yang <em>fresh</em>, lengkap dengan rumusan masalah, grand theory, serta referensi jurnal internasional ter-update agar dosen pembimbingmu langsung meng-ACC-nya.
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20stuck%20dan%20butuh%20bantuan%20mencari%20judul%20skripsi%20yang%20menarik." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20stuck%20dan%20butuh%20bantuan%20mencari%20judul%20skripsi%20yang%20menarik." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Konsultasi Judul Skripsi
                     </a>
                 </div>
@@ -220,7 +220,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         Tidak perlu buang waktu dan air mata! Tim ahli dari <strong>Pena Elit</strong> siap memberikan <a href="jasa-skripsi-purwakarta.html" class="text-brand-600 font-bold hover:underline">Jasa Pendampingan Penyusunan Proposal (Bab 1-3)</a>. Kami akan merumuskan Latar Belakang dengan alur pemikiran yang logis, lengkap dengan data empiris dan research gap yang dijamin membuat dosen pembimbing terpukau!
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20bantuan%20untuk%20menyusun%20dan%20memperbaiki%20Bab%201%20skripsi." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20bantuan%20untuk%20menyusun%20dan%20memperbaiki%20Bab%201%20skripsi." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Bantu Saya Susun Bab 1
                     </a>
                 </div>
@@ -288,7 +288,7 @@ const articles = [
                     <p class="text-slate-700 mb-6 relative z-10">
                         Serahkan beban administratif itu kepada <strong>Pena Elit</strong>! Kami menyediakan <a href="jasa-format-template-skripsi.html" class="text-brand-600 font-bold hover:underline">Jasa Perapihan Format & Penurunan Plagiasi Turnitin</a>. Kami akan merombak total tampilan skripsimu agar rapi 100% sesuai panduan kampus, mem-parafrase kalimat agar lolos Turnitin, dan merapikan daftar pustaka dengan Mendeley dalam waktu singkat (24 Jam)!
                     </p>
-                    <a href="https://wa.me/6281770450775?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20jasa%20perapihan%20format%20skripsi%20dan%20parafrase%20Turnitin." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
+                    <a href="https://wa.me/6283804374017?text=Halo%20Admin%20Pena%20Elit%2C%20saya%20butuh%20jasa%20perapihan%20format%20skripsi%20dan%20parafrase%20Turnitin." target="_blank" class="inline-block bg-brand-900 text-white px-6 py-3 rounded-xl font-medium shadow-md hover:bg-brand-800 transition-colors relative z-10">
                         <i class="fa-brands fa-whatsapp mr-2"></i> Jadikan Skripsimu Sempurna
                     </a>
                 </div>
